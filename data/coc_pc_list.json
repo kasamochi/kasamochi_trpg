@@ -1,5 +1,104 @@
 [
   {
+    "id": "hoshino-hisui",
+    "name": "保志野ひすゐ",
+    "name_kana": "Hoshino Hisui",
+    "image": "dummy.jpg",
+    "origin": "現代",
+    "age": 20,
+    "job": "大学生",
+    "last_active": 2026,
+    "first_active": [
+      "普通シナリオ"
+    ],
+    "gender": "女",
+    "myth": false,
+    "family": "保志野",
+    "organization": null,
+    "relations": {
+      "partner": false,
+      "buddy": true,
+      "external": false
+    },
+    "params": {
+      "STR": 11,
+      "CON": 14,
+      "POW": 16,
+      "DEX": 10,
+      "APP": 12,
+      "SIZ": 11,
+      "INT": 14,
+      "EDU": 13
+    },
+    "features": [
+      "天気予報士",
+      "不思議ちゃん"
+    ],
+    "personality": "素直、好奇心が強い、喜怒哀楽豊か",
+    "colors": [
+      "#38B48B"
+    ],
+    "description": "地学専攻。将来の夢は宇宙飛行士だが、募集機会が少ない上に競争率が高い職業なので、現状の就職希望は気象予報関連である。\n命は大事にするが一方で冒険者気質で、バイト代を貯めてダイビングやスカイダイビングや登山なども行っている。\n幼少期は「目を離すといなくなる」「下校中に気になった方向へ進んで行方不明になる」と親泣かせの無自覚問題児であった。",
+    "history": [
+      "ライカの行方（予定）"
+    ],
+    "status": "待機中",
+    "traits": [
+      "天気予報士",
+      "不思議ちゃん"
+    ],
+    "novel_url": "https://iachara.com/view/15887983"
+  },{
+    "id": "iokibe-mizuki",
+    "name": "五百旗頭水貴",
+    "name_kana": "Iokibe Mizuki",
+    "image": "iokibe-mizuki.png",
+    "origin": "現代",
+    "age": 25,
+    "job": "水族館飼育員",
+    "last_active": 2026,
+    "first_active": [
+      "秘匿シナリオ"
+    ],
+    "gender": "男",
+    "myth": false,
+    "family": null,
+    "organization": null,
+    "relations": {
+      "partner": false,
+      "buddy": true,
+      "external": false
+    },
+    "params": {
+      "STR": 12,
+      "CON": 13,
+      "POW": 14,
+      "DEX": 11,
+      "APP": 14,
+      "SIZ": 12,
+      "INT": 14,
+      "EDU": 17
+    },
+    "features": [
+      "芸術的才能",
+      "愛書家"
+    ],
+    "personality": "紳士的、上品、愛情深い",
+    "colors": [
+      "#4169E1"
+    ],
+    "description": "普段は冷静沈着だが、自分のことになるとけっこうすぐテンパる（POW14）。\n趣味で、日本執事協会登録レベルⅢの中級バトラー資格を取得している\n家族構成として、ハウスキーパーをやっている姉がいる。家族揃って「何かの世話をする仕事」が生業である。",
+    "history": [
+      "Mua HO2（進行中）"
+    ],
+    "status": "稼働中",
+    "traits": [
+      "芸術的才能",
+      "愛書家",
+      "生物学"
+    ],
+    "novel_url": "https://iachara.com/view/15540547"
+  },{
     "id": "nabari-jinbee",
     "name": "隠仁兵衛",
     "name_kana": "Nabari Jinbee",
